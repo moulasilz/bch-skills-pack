@@ -1,0 +1,11 @@
+{
+  "selected": "msedge:Profile 2",
+  "browsers": [
+    {
+      "id": "msedge:Profile 2",
+      "browser": "msedge",
+      "profile": "Profile 2",
+      "token": "<PASTE_YOUR_LOCAL_EXTENSION_TOKEN_HERE>"
+    }
+  ]
+}
